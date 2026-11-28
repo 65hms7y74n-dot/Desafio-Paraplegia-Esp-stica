@@ -742,8 +742,8 @@ function buildReport(st) {
         doc.setPage(i);
         doc.setDrawColor(226, 232, 240); doc.line(margin, pageH - 14, pageW - margin, pageH - 14);
         doc.setTextColor(...muted); doc.setFont("helvetica", "normal"); doc.setFontSize(8);
-        doc.text(pdfText("Simulação Genética Médica · Criado por: Profa. Dra. Karina Griesi e Carolina Souza Sanchez"), margin, pageH - 9);
-        doc.text(`Gerado em ${fmtDate(Date.now())} · Página ${i} de ${pages}`, pageW - margin, pageH - 9, { align: "right" });
+        doc.text(pdfText("Simulação Genética Médica · Criado por: Profa. Dra. Karina Griesi, Carolina Souza Sanchez e Felipe Louza Rassi"), margin, pageH - 9);
+        doc.text(`Gerado em ${fmtDate(Date.now())} · Página ${i} de ${pages}`, margin, pageH - 5);
     }
     return doc;
 }
