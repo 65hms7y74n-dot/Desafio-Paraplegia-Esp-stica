@@ -108,9 +108,9 @@ body {
 .result-flashcard {
   background: #ffffff; border-radius: 12px; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); 
   margin-bottom: 25px; border: 1px solid #e2e8f0; overflow: hidden;
-  opacity: 0; transform: translateY(-20px) scale(0.98); animation: cardEntrance 0.5s forwards;
+  animation: cardEntrance 0.5s both;
 }
-@keyframes cardEntrance { to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes cardEntrance { from { opacity: 0; transform: translateY(-20px) scale(0.98); } to { opacity: 1; transform: none; } }
 .result-header { background: #eff6ff; border-bottom: 1px solid #dbeafe; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; }
 .result-title { font-weight: 700; color: #1e40af; display: flex; align-items: center; gap: 8px; }
 .result-body { padding: 20px; color: #334155; line-height: 1.6; }
@@ -177,7 +177,7 @@ footer { text-align: center; margin-top: 40px; padding: 20px; color: #94a3b8; fo
 .exam-btn.done { background: #059669; }
 .result-flashcard.pending .result-header { background: #f8fafc; }
 .result-flashcard.pending .result-time { color: var(--text-muted); font-style: italic; }
-.result-flashcard.no-anim { animation: none; opacity: 1; transform: none; }
+.result-flashcard.no-anim { animation: none; }
 .result-flashcard.flash { animation: flashCard 1.2s; }
 @keyframes flashCard { 0%, 100% { box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); } 30% { box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.45); } }
 .download-btn { display: inline-block; padding: 8px 15px; background-color: #1e3a8a; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 0.9em; }
